@@ -1,0 +1,59 @@
+NOTE: Option OBS changed to 100.
+NOTE: The session CASAUTO connected successfully to Cloud Analytic Services localhost using port 5570. The UUID is 2655ce41-2c85-4421-8ccf-8e90e223a865. The user is jenner and the default CASLIB is CASUSER(jenner).
+NOTE: The session is using 1 workers.
+NOTE: The libref CASUSER was assigned for the caslib 'CASUSER(jenner)'.
+NOTE: Library FORMATS does not exist.
+NOTE: The libref FORMATS was assigned for the caslib 'Formats'.
+NOTE: Library PUBLIC does not exist.
+NOTE: The libref PUBLIC was assigned for the caslib 'Public'.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: PROC FORMAT LIBRARY= catalog name 'GENFMTS' is not yet honored; format entries are stored in the default catalog of library WORK.
+NOTE: FORMAT $codes defined (4 ranges).
+NOTE: FORMAT response defined (4 ranges).
+NOTE: FORMAT MPGrating defined (4 ranges).
+NOTE: PROC FORMAT library=WORK
+
+NOTE: PROC FORMAT LIBRARY= catalog name 'MAILFMTS' is not yet honored; format entries are stored in the default catalog of library WORK.
+NOTE: FORMAT $officeCodes defined (4 ranges).
+NOTE: FORMAT $regionCodes defined (4 ranges).
+NOTE: PROC FORMAT library=WORK
+
+NOTE: PROC FORMAT LIBRARY= catalog name 'GENFMTS' is not yet honored; format entries are stored in the default catalog of library WORK.
+NOTE: CNTLOUT: Exported 20 format entries to work.genfmts
+NOTE: PROC PRINT data=work.genfmts
+
+NOTE: PROC PRINT completed: 20 observations printed, 4 variables
+NOTE: PROC FORMAT library=WORK
+
+NOTE: CNTLIN: Loaded 20 format entries from work.genfmts
+WARNING: The CAS statement option FMTLIBNAME is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option MEMBERS is accepted but has no effect in the Jenner local CAS emulation.
+NOTE: No format libraries are available in session CASAUTO.
+WARNING: The CAS statement option SAVEFMTLIB is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option FMTLIBNAME is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option CASLIB is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option TABLE is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option REPLACE is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option PROMOTE is accepted but has no effect in the Jenner local CAS emulation.
+NOTE: The session CASAUTO is already active.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: PROC FORMAT LIBRARY= catalog name 'MAILFMTS' is not yet honored; format entries are stored in the default catalog of library WORK.
+NOTE: CNTLOUT: Exported 20 format entries to work.mailfmts
+NOTE: PROC PRINT data=work.mailfmts
+
+NOTE: PROC PRINT completed: 20 observations printed, 4 variables
+NOTE: PROC FORMAT library=WORK
+
+NOTE: CNTLIN: Loaded 20 format entries from work.mailfmts
+WARNING: The CAS statement option FMTLIBNAME is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option MEMBERS is accepted but has no effect in the Jenner local CAS emulation.
+NOTE: No format libraries are available in session CASAUTO.
+WARNING: The CAS statement option SAVEFMTLIB is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option FMTLIBNAME is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option CASLIB is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option TABLE is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option REPLACE is accepted but has no effect in the Jenner local CAS emulation.
+WARNING: The CAS statement option PROMOTE is accepted but has no effect in the Jenner local CAS emulation.
+NOTE: The session CASAUTO is already active.

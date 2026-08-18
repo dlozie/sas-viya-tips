@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: The session CASAUTO connected successfully to Cloud Analytic Services localhost using port 5570. The UUID is 383f5940-93ab-4e45-af6d-d0941f52c5bb. The user is jenner and the default CASLIB is CASUSER(jenner).
+NOTE: The session is using 1 workers.
+NOTE: The libref CASUSER was assigned for the caslib 'CASUSER(jenner)'.
+NOTE: Library FORMATS does not exist.
+NOTE: The libref FORMATS was assigned for the caslib 'Formats'.
+NOTE: Library PUBLIC does not exist.
+NOTE: The libref PUBLIC was assigned for the caslib 'Public'.
+NOTE: DATA public.ptv_train_shp
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote public.ptv_train_shp (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FCMP outlib=work.funcs.geo
+
+NOTE: Function stationDistance stored to work.funcs.geo.
+NOTE: Option CMPLIB changed to WORK.FUNCS.
+NOTE: DATA public.stationIncident
+
+
+NOTE: Wrote public.stationIncident (100 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=public.stationIncident
+
+NOTE: PROC PRINT completed: 20 observations printed, 5 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

@@ -1,0 +1,38 @@
+{
+  "_captured_at": "2026-08-18T00:55:00Z",
+  "_captured_run_id": "r_57438bcd575445e1bc6955ae21926570",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: FORMAT $codes defined (4 ranges).",
+    "NOTE: FORMAT response defined (4 ranges).",
+    "NOTE: FORMAT MPGrating defined (4 ranges).",
+    "NOTE: CNTLOUT: Exported 20 format entries to work.genfmts",
+    "NOTE: CNTLIN: Loaded 20 format entries from work.genfmts"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The CAS statement option FMTLIBNAME is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option MEMBERS is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option SAVEFMTLIB is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option FMTLIBNAME is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option CASLIB is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option TABLE is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option REPLACE is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option PROMOTE is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option FMTLIBNAME is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option MEMBERS is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option SAVEFMTLIB is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option FMTLIBNAME is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option CASLIB is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option TABLE is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option REPLACE is accepted but has no effect in the Jenner local CAS emulation.",
+      "The CAS statement option PROMOTE is accepted but has no effect in the Jenner local CAS emulation."
+    ]
+  }
+}
