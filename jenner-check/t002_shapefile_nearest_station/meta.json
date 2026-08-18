@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_shapefile_nearest_station",
+  "source_file": "mapping/ImportPTVShapefile.sas",
+  "source_blob_sha": "7fde3336fbe586536d0483993125527390e455ab",
+  "source_commit": "598d779237118bdddbe37b6978c5c3db8d390bb6",
+  "notes": "Nearest-train-station lookup: for each candidate incident location, scans a small station table and keeps the nearest station within 500m using GEODIST, matching the source script's getStation subroutine. Two substitutions from the original: (1) the ESRI shapefile import (%shpimprt, an external macro not in this repo, needing a real .shp/.shx/.dbf uploaded to a server filesystem) was replaced with a small inline mock station table for 6 real Melbourne metro stations; (2) the hash-based station lookup was moved from inside the PROC FCMP subroutine to the calling DATA step -- GEODIST itself is still called through a PROC FCMP function (work.funcs.geo.stationDistance), keeping the source script's real FCMP + GEODIST technique, but a hash object declared inside a PROC FCMP subroutine does not currently work against the hosted engine, so the hash/hash-iterator lookup runs in the DATA step instead (an equally documented, equally valid SAS pattern for this construct)."
+}

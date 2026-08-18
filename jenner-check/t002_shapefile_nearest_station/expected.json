@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T01:05:00Z",
+  "_captured_run_id": "r_e9ef1a74c0e34a609c8a173ec3c07206",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote public.ptv_train_shp (6 rows, 3 columns).",
+    "NOTE: PROC FCMP outlib=work.funcs.geo",
+    "NOTE: Function stationDistance stored to work.funcs.geo.",
+    "NOTE: DATA public.stationIncident"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR",
+    "Unlicensed"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

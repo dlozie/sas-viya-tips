@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cas_format_promotion",
+  "source_file": "CASProgramming/CreateGlobalUserDefinedFormats.sas",
+  "source_blob_sha": "ade10b97b68b724be2ab5cf36bf7c10e78af1ca0",
+  "source_commit": "598d779237118bdddbe37b6978c5c3db8d390bb6",
+  "notes": "Builds two PROC FORMAT catalogs (codes/response/MPGrating, officeCodes/regionCodes), exports each to a table via CNTLOUT, reloads via CNTLIN into a CAS-session format library, lists the library's members, then saves/promotes it for global CAS use. One corrected spelling: the script's CAS-statement subcommand LISTFORMAT (singular) is not documented SAS Viya syntax -- the correct plural form LISTFORMATS was substituted (SAS CAS Language Reference, casref); everything else in the macro and format definitions is unmodified."
+}

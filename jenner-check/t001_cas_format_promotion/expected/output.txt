@@ -1,0 +1,47 @@
+
+  Obs       FMTNAME  START   END        LABEL
+-----  ------------  -----  ----  -----------
+    1  $CODES        A      A     Alpha
+    2  $CODES        B      B     Beta
+    3  $CODES        C      C     Charlie
+    4  $CODES        D      D     Delta
+    5  $OFFICECODES  CHI    CHI   Chicago
+    6  $OFFICECODES  NYC    NYC   New York
+    7  $OFFICECODES  ATL    ATL   Atlanta
+    8  $OFFICECODES  CUP    CUP   Cupertino
+    9  $REGIONCODES  E      E     East
+   10  $REGIONCODES  W      W     West
+   11  $REGIONCODES  N      N     North
+   12  $REGIONCODES  S      S     South
+   13  MPGRATING     34     HIGH  Excellent
+   14  MPGRATING     24     34    Good
+   15  MPGRATING     19     24    Fair
+   16  MPGRATING     LOW    19    Poor
+   17  RESPONSE      1      1     Yes
+   18  RESPONSE      2      2     No
+   19  RESPONSE      3      3     Undecided
+   20  RESPONSE      4      4     No response
+
+  Obs       FMTNAME  START   END        LABEL
+-----  ------------  -----  ----  -----------
+    1  $CODES        A      A     Alpha
+    2  $CODES        B      B     Beta
+    3  $CODES        C      C     Charlie
+    4  $CODES        D      D     Delta
+    5  $OFFICECODES  CHI    CHI   Chicago
+    6  $OFFICECODES  NYC    NYC   New York
+    7  $OFFICECODES  ATL    ATL   Atlanta
+    8  $OFFICECODES  CUP    CUP   Cupertino
+    9  $REGIONCODES  E      E     East
+   10  $REGIONCODES  W      W     West
+   11  $REGIONCODES  N      N     North
+   12  $REGIONCODES  S      S     South
+   13  MPGRATING     34     HIGH  Excellent
+   14  MPGRATING     24     34    Good
+   15  MPGRATING     19     24    Fair
+   16  MPGRATING     LOW    19    Poor
+   17  RESPONSE      1      1     Yes
+   18  RESPONSE      2      2     No
+   19  RESPONSE      3      3     Undecided
+   20  RESPONSE      4      4     No response
+
